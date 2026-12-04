@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Барановичское райпо — Районное потребительское общество</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <div class="topbar">
+        <div class="wrap">
+            <div class="brand">
+                <div class="mark">БР</div>
+                <div class="txt"><b>БАРАНОВИЧСКИЙ РАЙПО</b><span>Районное потребительское общество</span></div>
+            </div>
+            <div class="burger" onclick="document.getElementById('m').classList.toggle('open')">☰</div>
+            <nav class="menu" id="m">
+                <a href="#about" class="active">О Барановичском райпо</a>
+                <a href="#acts">Продукция предприятий</a>
+                <a href="#re">Недвижимость и Вакансии</a>
+                <a href="#gallery">Новости</a>
+                <a href="#logos">Партнёры</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-left">
+            <span class="warn">ВНИМАНИЕ!</span>
+            <div class="basket">
+                <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.16 14h9.45c.74 0 1.41-.41 1.75-1.09l3.24-6.53A.99.99 0 0 0 21.3 5H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 16.37 5.48 18 7 18h12v-2H7l1.1-2z" /></svg>
+            </div>
+            <div class="arrows">
+                <a href="list.html" class="arrow-btn"><i></i> ЭЛЕКТРОННЫЙ КАТАЛОГ</a>
+                <a href="order-products.html" class="arrow-btn"><i></i> ЗАКАЗАТЬ ПРОДУКЦИЮ</a>
+                <a href="partners.html" class="arrow-btn"><i></i> СТАТЬ ПАРТНЁРОМ</a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <img src="images/hero-fruits.jpg" alt="Свежие овощи и фрукты" onerror="this.style.display='none'">
+            <div class="ph">ФОТО: свежие овощи и фрукты</div>
+        </div>
+    </section>
+
+    <!-- О КОМПАНИИ -->
+    <section class="sec" id="about">
+        <div class="wrap">
+            <h2 class="stitle">О компании</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>В организационную структуру Барановичского райпо входят районные потребительские общества, унитарные предприятия и филиалы. Общество объединяет взаимодействующие между собой отрасли и виды деятельности.</p>
+                    <p>В системе действуют торговые объекты, автомагазины, объекты общественного питания, рынки. Материально-техническая база включает хлебозаводы, мясоперерабатывающие и кондитерские цеха, заготовительные пункты.</p>
+                    <p>Мы ведём заготовку, переработку и реализацию сельскохозяйственной продукции, дикорастущих ягод и грибов, вторичного сырья.</p>
+                </div>
+                <div class="acc">
+                    <details open><summary>Лицензии и разрешения</summary><div class="body">Сведения о лицензиях и разрешениях на осуществление деятельности.</div></details>
+                    <details><summary>Отчёты</summary><div class="body">Финансовая и публичная отчётность предприятия.</div></details>
+                    <details><summary>Культура и общественная жизнь</summary><div class="body">Мероприятия, социальная ответственность и культурные проекты.</div></details>
+                    <details><summary>Новости</summary><div class="body">Актуальные события и анонсы акций райпо.</div></details>
+                    <details><summary>История потребительской кооперации</summary><div class="body">Хронология развития кооперации в регионе.</div></details>
+                    <details><summary>Партнёры</summary><div class="body">Организации и предприятия-партнёры.</div></details>
+                    <details><summary>Прочие ссылки</summary><div class="body">Полезные ресурсы и нормативные документы.</div></details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФОТОГАЛЕРЕЯ -->
+    <section class="sec alt" id="gallery">
+        <div class="wrap">
+            <h2 class="stitle">Фотогалерея</h2>
+            <div class="gallery">
+                <div class="g-item"><img src="images/g1.jpg" onerror="this.remove()"><span>Производство</span></div>
+                <div class="g-item"><img src="images/g2.jpg" onerror="this.remove()"><span>Цех</span></div>
+                <div class="g-item"><img src="images/g3.jpg" onerror="this.remove()"><span>Магазин</span></div>
+                <div class="g-item"><img src="images/g4.jpg" onerror="this.remove()"><span>Кафе</span></div>
+                <div class="g-item"><img src="images/g5.jpg" onerror="this.remove()"><span>Склад</span></div>
+                <div class="g-item"><img src="images/g6.jpg" onerror="this.remove()"><span>Транспорт</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОТРАСЛИ ДЕЯТЕЛЬНОСТИ -->
+    <section class="sec" id="acts">
+        <div class="wrap">
+            <h2 class="stitle">Отрасли деятельности</h2>
+            <div class="acts">
+                <div class="act"><div class="pic"><span class="badge">ТОРГОВЛЯ</span><img src="images/retail.jpg" onerror="this.remove()"></div><div class="cap">Торговля</div></div>
+                <div class="act"><div class="pic"><span class="badge">ПРОИЗВОДСТВО</span><img src="images/production.jpg" onerror="this.remove()"></div><div class="cap">Промышленность</div></div>
+                <div class="act"><div class="pic"><span class="badge">ПИТАНИЕ</span><img src="images/catering.jpg" onerror="this.remove()"></div><div class="cap">Общественное питание</div></div>
+                <div class="act"><div class="pic"><span class="badge">ЗАГОТОВКИ</span><img src="images/blanks.jpg" onerror="this.remove()"></div><div class="cap">Заготовительная отрасль</div></div>
+                <div class="act"><div class="pic"><span class="badge">ЛОГИСТИКА</span><img src="images/transport.jpg" onerror="this.remove()"></div><div class="cap">Транспорт</div></div>
+                <div class="act wide"><div class="pic import"><span class="io">IMPORT</span><span class="io">EXPORT</span></div><div class="cap">Внешнеэкономическая деятельность</div></div>
+                <div class="act"><div class="pic"><span class="badge">ОБУЧЕНИЕ</span><img src="images/education.jpg" onerror="this.remove()"></div><div class="cap">Учебные заведения</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- НЕДВИЖИМОСТЬ И ВАКАНСИИ -->
+    <section class="sec alt" id="re">
+        <div class="wrap">
+            <h2 class="stitle">Недвижимость и Вакансии</h2>
+            <div class="re-grid">
+                <div class="re-card"><div class="pic"><span class="pin">А</span><img src="images/rent.jpg" onerror="this.remove()"></div><a href="real-estate.html" class="btn b1">Аренда недвижимости</a></div>
+                <div class="re-card"><div class="pic"><span class="pin">П</span><img src="images/sale.jpg" onerror="this.remove()"></div><a href="real-estate.html" class="btn b2">Продажа недвижимости</a></div>
+                <div class="re-card"><div class="pic"><span class="pin">А</span><img src="images/auction.jpg" onerror="this.remove()"></div><button class="btn b3">Объявления (аукционы)</button></div>
+                <div class="re-card"><div class="pic"><span class="pin">В</span><img src="images/vacancy.jpg" onerror="this.remove()"></div><button class="btn b4">Вакансии</button></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЛОГОТИПЫ / НАГРАДЫ -->
+    <section class="sec" id="logos">
+        <div class="wrap">
+            <div class="logos">
+                <div class="logo-box">Награда<br>1</div>
+                <div class="logo-box">Союз<br>Потребкооперации</div>
+                <div class="logo-box">Сертификат<br>качества</div>
+                <div class="logo-box">Партнёр<br>года</div>
+                <div class="logo-box">Эмблема<br>района</div>
+                <div class="logo-box">Логотип<br>БР</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="sec alt" id="contacts">
+        <div class="wrap">
+            <h2 class="stitle">Контакты</h2>
+            <div class="contacts">
+                <div class="map">
+                    <div class="ph">Здесь будет карта (вставь iframe Яндекс.Карт)</div>
+                </div>
+                <div class="c-info">
+                    <div><h4>Адрес</h4><p>Республика Беларусь, г. Барановичи,<br>ул. Гагарина, 19</p></div>
+                    <div><h4>Телефон</h4><p>+375 (163) XX-XX-XX</p></div>
+                    <div><h4>E-mail</h4><p>info@baranovichi-raipo.by</p></div>
+                    <div class="row">
+                        <a class="call" href="tel:+375163000000">Позвонить</a>
+                        <a class="mail" href="mailto:info@baranovichi-raipo.by">Написать</a>
+                    </div>
+                    <a class="all" href="#">Все контакты</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap">
+            <p>&copy; 2026 <b>Барановичское районное потребительское общество</b>. Все права защищены.</p>
+            <p>Цены в магазинах могут незначительно отличаться. Актуальную информацию уточняйте по телефону.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
