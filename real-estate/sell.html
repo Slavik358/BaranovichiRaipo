@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Недвижимость — Барановичское райпо</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <div class="topbar">
+        <div class="wrap">
+            <div class="brand">
+                <div class="mark">БР</div>
+                <div class="txt"><b>БАРАНОВИЧСКИЙ РАЙПО</b><span>Районное потребительское общество</span></div>
+            </div>
+            <div class="burger" onclick="document.getElementById('m').classList.toggle('open')">☰</div>
+            <nav class="menu" id="m">
+                <a href="../index.html">Главная</a>
+                <a href="../list.html">Магазины и товары</a>
+                <a href="#" class="active">Недвижимость</a>
+                <a href="../index.html#re">Вакансии</a>
+                <a href="../index.html#contacts">Контакты</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- СПИСОК ОБЪЕКТОВ -->
+    <section class="sec">
+        <div class="wrap">
+            <h2 class="stitle">Объекты недвижимости</h2>
+            <p style="color: var(--muted); margin-bottom: 20px; font-size: 15px;">
+                Нажмите на карточку объекта, чтобы раскрыть панель с характеристиками, ценой и контактами ответственного.
+            </p>
+            <div class="shops-grid">
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/garage.jpg" alt="Гараж-мастерские" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>Здание гараж-мастерских, г. Барановичи</h3>
+                                <p>г.Барановичи пер.Рабочий 2-й, 13</p>
+                                <p>15,85 соток · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>гараж-мастерская</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>481 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на земельный участок</span><b>да</b></div>
+                            <div class="spec-row"><span>Кадастровый номер участка</span><b>141000000005004788</b></div>
+                            <div class="spec-row full"><span>Цена</span><b class="price-val">155200</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2659">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/shop-yachmino.jpg" alt="Здание магазина" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>Здание магазина д.Ямично</h3>
+                                <p>Миловидский с/с, д.Ямично, ул.Сосновая, 16</p>
+                                <p>3,62 соток · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>здание магазина</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>153 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на земельный участок</span><b>да</b></div>
+                            <div class="spec-row"><span>Кадастровый номер участка</span><b>1270485007101000040</b></div>
+                            <div class="spec-row full"><span>Цена</span><b class="price-val">8000</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2587">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/mall-gorodishe.jpg" alt="торговый центр" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>торговый центр гп.Городище</h3>
+                                <p>гп.Городище ул.Вежновца, 3</p>
+                                <p>14,78 соток · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>магазин</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>767 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>2</b></div>
+                            <div class="spec-row"><span>Наличие документов на строение</span><b>нет</b></div>
+                            <div class="spec-row"><span>Кадастровый номер участка</span><b>120455500001000033</b></div>
+                            <div class="spec-row full"><span>Цена</span><b class="price-val">51000</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2292">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/house.jpg" alt="квартира" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>двухкомнатная квартира г.п. Городище</h3>
+                                <p>Барановичский район, г.п. Городище, ул. Вежновца,19-4</p>
+                                <p>36 кв.м. · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>квартира</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>36 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>2</b></div>
+                            <div class="spec-row"><span>Наличие документов на строение</span><b>да</b></div>
+                            <div class="spec-row full"><span>Цена</span><b class="price-val">12000</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2700">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/restourant-girmantovci.jpg" alt="торговый центр" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>Помещение бутербродной аг.Гирмантовцы</h3>
+                                <p>Городищенский с/с, аг. Гирмантовцы, ул. Юбилейная, 35А</p>
+                                <p>17,74 соток · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>помещение бутербродной</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>146,9 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на строение</span><b>да</b></div>
+                            <div class="spec-row"><span>Кадастровый номер участка</span><b>120481201901000160</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2578">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/sklad.jpg" alt="Гараж-мастерские" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>картофелехранилище и кирпичный склад гп.Городище</h3>
+                                <p>Барановичский р-н, Городищенский с/с, г.п. Городище, ул. Октябрьская, 1</p>
+                                <p>65,71 соток · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>склады</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>1137,9 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на земельный участок</span><b>да</b></div>
+                            <div class="spec-row"><span>Кадастровый номер участка</span><b>120481290601000899</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2070">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/stolovaya.jpg" alt="Гараж-мастерские" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>Здание столовой аг.Лесная</h3>
+                                <p>Барановичский район, аг. Лесная, ул. Акимова, 11</p>
+                                <p>9,56 соток · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>здание столовой</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>237,4 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на строение</span><b>да</b></div>
+                            <div class="spec-row"><span>Кадастровый номер участка</span><b>120483502601000623</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2577">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/shop-alsevichi.jpg" alt="Гараж-мастерские" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>Здание магазина д.Ольсевичи</h3>
+                                <p>Барановичский р-н, Крошинский с/с, д. Ольсевичи, ул. Зеленая, 30</p>
+                                <p>9,56 соток · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>здание магазина</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>237,4 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на строение</span><b>нет</b></div>
+                            <div class="spec-row full"><span>Цена</span><b class="price-val">30000</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2575">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/sell/stolovaya-polonechka.jpg" alt="Гараж-мастерские" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>здание столовой д.Полонечка</h3>
+                                <p>Барановичский р-н, Вольновский с/с, д. Полонечка, ул. Центральная, 21</p>
+                                <p>306,4 кв.м. · Продажа</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>столовая</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>306,4 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на земельный участок</span><b>да</b></div>
+                            <div class="spec-row full"><span>Цена</span><b class="price-val">46000</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/object/detail.php?ID=2574">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="wrap">
+            <p>&copy; 2026 <b>Барановичское районное потребительское общество</b>. Все права защищены.</p>
+            <p>Цены и характеристики носят справочный характер. Актуальную информацию уточняйте по телефону.</p>
+        </div>
+    </footer>
+
+    <!-- СКРИПТ ФИЛЬТРАЦИИ -->
+    <script>
+        const chips = document.querySelectorAll('.chip');
+        const cards = document.querySelectorAll('.re-object');
+        const count = document.getElementById('objCount');
+
+        chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+        chips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+
+        const filter = chip.dataset.filter;
+        let visible = 0;
+
+        cards.forEach(card => {
+        const show = filter === 'all' || card.dataset.district === filter;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+        });
+
+        count.innerHTML = 'Показано <b>' + visible + '</b> из <b>' + cards.length + '</b> объектов';
+        });
+        });
+    </script>
+
+</body>
+</html>

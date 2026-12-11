@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Недвижимость — Барановичское райпо</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <div class="topbar">
+        <div class="wrap">
+            <div class="brand">
+                <div class="mark">БР</div>
+                <div class="txt"><b>БАРАНОВИЧСКИЙ РАЙПО</b><span>Районное потребительское общество</span></div>
+            </div>
+            <div class="burger" onclick="document.getElementById('m').classList.toggle('open')">☰</div>
+            <nav class="menu" id="m">
+                <a href="../index.html">Главная</a>
+                <a href="../list.html">Магазины и товары</a>
+                <a href="#" class="active">Недвижимость</a>
+                <a href="../index.html#re">Вакансии</a>
+                <a href="../index.html#contacts">Контакты</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- СПИСОК ОБЪЕКТОВ -->
+    <section class="sec">
+        <div class="wrap">
+            <h2 class="stitle">Объекты недвижимости</h2>
+            <p style="color: var(--muted); margin-bottom: 20px; font-size: 15px;">
+                Нажмите на карточку объекта, чтобы раскрыть панель с характеристиками, ценой и контактами ответственного.
+            </p>
+            <div class="shops-grid">
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/rent/larek.jpg" alt="Здание магазина" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>Здание заготларька г.Барановичи</h3>
+                                <p>г.Барановичи ул.Заводская, 25</p>
+                                <p>4,42 соток · Аренда</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>здание заготовительного ларька</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>61 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на земельный участок</span><b>да</b></div>
+                            <div class="spec-row"><span>Кадастровый номер участка</span><b>141000000003003892</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/arenda/detail.php?ID=2706">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/rent/shop-kroshin.jpg" alt="торговый центр" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>магазин аг. Крошин</h3>
+                                <p>Крошинский с/с, аг.Крошин, ул. Советская 9А</p>
+                                <p>144 кв.м. · Аренда</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>магазин</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>144 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на строение</span><b>нет</b></div>
+                            <div class="spec-row"><span>Наличие документов на земельный участок</span><b>нет</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/arenda/detail.php?ID=2705">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/rent/sklad.jpg" alt="квартира" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>складские помещения 480м² Барановичи </h3>
+                                <p>г.Барановичи Слонимское шоссе 28</p>
+                                <p>480,9 кв.м. · Аренда</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>складские помещения</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>480,9 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>2</b></div>
+                            <div class="spec-row"><span>Наличие документов на строение</span><b>да</b></div>
+                            <div class="spec-row"><span>Наличие документов на земельный участок</span><b>да</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/arenda/detail.php?ID=1988">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- ОБЪЕКТ 1 -->
+                <details class="shop-card re-object" data-district="baranovichi">
+                    <summary>
+                        <div class="shop-header">
+                            <div class="shop-icon">
+                                <img src="../images/real-estate/rent/office.jpg" alt="торговый центр" onerror="this.outerHTML='<div class=\'fallback\'>ГМ</div>'">
+                            </div>
+                            <div class="shop-info">
+                                <h3>офисные помещения г.Барановичи</h3>
+                                <p>Брестская область, г.Барановичи, Слонимское шоссе 28/2</p>
+                                <p>25,3 и 78,2 кв.м. · Аренда</p>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="shop-products">
+                        <div class="spec-table">
+                            <div class="spec-row"><span>Назначение</span><b>административно-хозяйственное здание</b></div>
+                            <div class="spec-row"><span>Площадь</span><b>25,3 и 78,2 кв.м.</b></div>
+                            <div class="spec-row"><span>Этажность</span><b>1</b></div>
+                            <div class="spec-row"><span>Наличие документов на строение</span><b>да</b></div>
+                            <div class="spec-row"><span>Кадастровый номер участка</span><b>120481201901000160</b></div>
+                        </div>
+                        <div class="re-actions">
+                            <a class="call" href="https://www.opsbrest.by/real_estate/arenda/detail.php?ID=1926">Подробнее</a>
+                        </div>
+                    </div>
+                </details>
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="wrap">
+            <p>&copy; 2026 <b>Барановичское районное потребительское общество</b>. Все права защищены.</p>
+            <p>Цены и характеристики носят справочный характер. Актуальную информацию уточняйте по телефону.</p>
+        </div>
+    </footer>
+
+    <!-- СКРИПТ ФИЛЬТРАЦИИ -->
+    <script>
+        const chips = document.querySelectorAll('.chip');
+        const cards = document.querySelectorAll('.re-object');
+        const count = document.getElementById('objCount');
+
+        chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+        chips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+
+        const filter = chip.dataset.filter;
+        let visible = 0;
+
+        cards.forEach(card => {
+        const show = filter === 'all' || card.dataset.district === filter;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+        });
+
+        count.innerHTML = 'Показано <b>' + visible + '</b> из <b>' + cards.length + '</b> объектов';
+        });
+        });
+    </script>
+
+</body>
+</html>
