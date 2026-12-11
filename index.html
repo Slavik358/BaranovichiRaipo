@@ -26,13 +26,11 @@
             </nav>
         </div>
     </div>
-
     <!-- HERO -->
     <section class="hero" id="home">
         <div class="hero-left">
-            <span class="warn">ВНИМАНИЕ!</span>
-            <div class="basket">
-                <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.16 14h9.45c.74 0 1.41-.41 1.75-1.09l3.24-6.53A.99.99 0 0 0 21.3 5H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 16.37 5.48 18 7 18h12v-2H7l1.1-2z" /></svg>
+            <div class="hero-logo-wrap">
+                <img src="images/index/logo.png" alt="Логотип райпо" onerror="this.style.display='none'">
             </div>
             <div class="arrows">
                 <a href="list.html" class="arrow-btn"><i></i> ЭЛЕКТРОННЫЙ КАТАЛОГ</a>
@@ -41,11 +39,9 @@
             </div>
         </div>
         <div class="hero-right">
-            <img src="images/hero-fruits.jpg" alt="Свежие овощи и фрукты" onerror="this.style.display='none'">
-            <div class="ph">ФОТО: свежие овощи и фрукты</div>
+            <img src="images/index/fruits.png" alt="Свежие овощи и фрукты" onerror="this.style.display='none'">
         </div>
     </section>
-
     <!-- О КОМПАНИИ -->
     <section class="sec" id="about">
         <div class="wrap">
@@ -68,8 +64,7 @@
             </div>
         </div>
     </section>
-
-    <!-- ФОТОГАЛЕРЕЯ -->
+    <!--
     <section class="sec alt" id="gallery">
         <div class="wrap">
             <h2 class="stitle">Фотогалерея</h2>
@@ -82,20 +77,26 @@
                 <div class="g-item"><img src="images/g6.jpg" onerror="this.remove()"><span>Транспорт</span></div>
             </div>
         </div>
-    </section>
+    </section>-->
 
     <!-- ОТРАСЛИ ДЕЯТЕЛЬНОСТИ -->
     <section class="sec" id="acts">
         <div class="wrap">
             <h2 class="stitle">Отрасли деятельности</h2>
             <div class="acts">
-                <div class="act"><div class="pic"><span class="badge">ТОРГОВЛЯ</span><img src="images/retail.jpg" onerror="this.remove()"></div><div class="cap">Торговля</div></div>
-                <div class="act"><div class="pic"><span class="badge">ПРОИЗВОДСТВО</span><img src="images/production.jpg" onerror="this.remove()"></div><div class="cap">Промышленность</div></div>
-                <div class="act"><div class="pic"><span class="badge">ПИТАНИЕ</span><img src="images/catering.jpg" onerror="this.remove()"></div><div class="cap">Общественное питание</div></div>
-                <div class="act"><div class="pic"><span class="badge">ЗАГОТОВКИ</span><img src="images/blanks.jpg" onerror="this.remove()"></div><div class="cap">Заготовительная отрасль</div></div>
-                <div class="act"><div class="pic"><span class="badge">ЛОГИСТИКА</span><img src="images/transport.jpg" onerror="this.remove()"></div><div class="cap">Транспорт</div></div>
-                <div class="act wide"><div class="pic import"><span class="io">IMPORT</span><span class="io">EXPORT</span></div><div class="cap">Внешнеэкономическая деятельность</div></div>
-                <div class="act"><div class="pic"><span class="badge">ОБУЧЕНИЕ</span><img src="images/education.jpg" onerror="this.remove()"></div><div class="cap">Учебные заведения</div></div>
+                <div class="act"><div class="pic"><span class="badge">ТОРГОВЛЯ</span><img src="images/index/shop.png" onerror="this.remove()"></div><div class="cap">Торговля</div></div>
+                <div class="act"><div class="pic"><span class="badge">ПРОИЗВОДСТВО</span><img src="images/index/production.png" onerror="this.remove()"></div><div class="cap">Промышленность</div></div>
+                <div class="act"><div class="pic"><span class="badge">ПИТАНИЕ</span><img src="images/index/cafe.png" onerror="this.remove()"></div><div class="cap">Общественное питание</div></div>
+                <div class="act"><div class="pic"><span class="badge">ЗАГОТОВКИ</span><img src="images/index/sklad.png" onerror="this.remove()"></div><div class="cap">Заготовительная отрасль</div></div>
+                <div class="act"><div class="pic"><span class="badge">ЛОГИСТИКА</span><img src="images/index/car.png" onerror="this.remove()"></div><div class="cap">Транспорт</div></div>
+                <div class="act">
+                    <div class="pic">
+                        <span class="badge">ВНЕШНЯЯ ТОРГОВЛЯ</span>
+                        <img src="images/index/economic.png" onerror="this.remove()">
+                    </div>
+                    <div class="cap">Внешнеэкономическая деятельность</div>
+                </div>
+                <div class="act"><div class="pic"><span class="badge">ОБУЧЕНИЕ</span><img src="images/index/education.png" onerror="this.remove()"></div><div class="cap">Учебные заведения</div></div>
             </div>
         </div>
     </section>
@@ -105,36 +106,21 @@
         <div class="wrap">
             <h2 class="stitle">Недвижимость и Вакансии</h2>
             <div class="re-grid">
-                <div class="re-card"><div class="pic"><span class="pin">А</span><img src="images/rent.jpg" onerror="this.remove()"></div><a href="real-estate.html" class="btn b1">Аренда недвижимости</a></div>
-                <div class="re-card"><div class="pic"><span class="pin">П</span><img src="images/sale.jpg" onerror="this.remove()"></div><a href="real-estate.html" class="btn b2">Продажа недвижимости</a></div>
-                <div class="re-card"><div class="pic"><span class="pin">А</span><img src="images/auction.jpg" onerror="this.remove()"></div><button class="btn b3">Объявления (аукционы)</button></div>
-                <div class="re-card"><div class="pic"><span class="pin">В</span><img src="images/vacancy.jpg" onerror="this.remove()"></div><button class="btn b4">Вакансии</button></div>
+                <div class="re-card"><div class="pic"><span class="pin">А</span><img src="images/index/house1.png" onerror="this.remove()"></div><a href="real-estate/rent.html" class="btn b1">Аренда недвижимости</a></div>
+                <div class="re-card"><div class="pic"><span class="pin">П</span><img src="images/index/house2.png" onerror="this.remove()"></div><a href="real-estate/sell.html" class="btn b2">Продажа недвижимости</a></div>
+                <div class="re-card"><div class="pic"><span class="pin">А</span><img src="images/index/house3.png" onerror="this.remove()"></div><a href="https://www.opsbrest.by/real_estate/auktsiony/" class="btn b3">Объявления (аукционы)</a></div>
+                <div class="re-card"><div class="pic"><span class="pin">В</span><img src="images/index/vacancy.png" onerror="this.remove()"></div><button class="btn b4">Вакансии</button></div>
             </div>
         </div>
     </section>
-
-    <!-- ЛОГОТИПЫ / НАГРАДЫ -->
-    <section class="sec" id="logos">
-        <div class="wrap">
-            <div class="logos">
-                <div class="logo-box">Награда<br>1</div>
-                <div class="logo-box">Союз<br>Потребкооперации</div>
-                <div class="logo-box">Сертификат<br>качества</div>
-                <div class="logo-box">Партнёр<br>года</div>
-                <div class="logo-box">Эмблема<br>района</div>
-                <div class="logo-box">Логотип<br>БР</div>
-            </div>
-        </div>
-    </section>
-
     <!-- КОНТАКТЫ -->
     <section class="sec alt" id="contacts">
         <div class="wrap">
             <h2 class="stitle">Контакты</h2>
             <div class="contacts">
                 <div class="map">
-                    <div class="ph">Здесь будет карта (вставь iframe Яндекс.Карт)</div>
-                </div>
+                        <img src="images/map/map.png" onerror="this.remove()">
+                 </div>
                 <div class="c-info">
                     <div><h4>Адрес</h4><p>Республика Беларусь, г. Барановичи,<br>ул. Гагарина, 19</p></div>
                     <div><h4>Телефон</h4><p>+375 (163) XX-XX-XX</p></div>

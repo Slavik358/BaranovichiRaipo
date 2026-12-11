@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стать партнёром — Барановичское райпо</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Дополнительные стили только для этой страницы */
+        .partner-intro {
+            background: var(--g-pale2);
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 4px solid var(--g-main);
+            margin-bottom: 30px;
+        }
+
+            .partner-intro h3 {
+                color: var(--g-dark);
+                font-size: 18px;
+                margin-bottom: 12px;
+            }
+
+            .partner-intro p {
+                color: var(--muted);
+                font-size: 15px;
+                line-height: 1.7;
+            }
+
+        .info-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 16px;
+            box-shadow: var(--shadow);
+            transition: .3s;
+        }
+
+            .info-card:hover {
+                border-color: var(--g-main);
+                transform: translateY(-2px);
+            }
+
+            .info-card h3 {
+                color: var(--g-dark);
+                font-size: 18px;
+                margin-bottom: 12px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+                .info-card h3 .icon {
+                    width: 40px;
+                    height: 40px;
+                    background: var(--g-pale);
+                    border-radius: 10px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 20px;
+                    flex-shrink: 0;
+                }
+
+            .info-card p, .info-card li {
+                color: var(--muted);
+                font-size: 14.5px;
+                line-height: 1.7;
+            }
+
+            .info-card ul {
+                list-style: none;
+                padding-left: 0;
+                margin-top: 10px;
+            }
+
+                .info-card ul li {
+                    padding-left: 20px;
+                    position: relative;
+                    margin-bottom: 8px;
+                }
+
+                    .info-card ul li::before {
+                        content: "✓";
+                        position: absolute;
+                        left: 0;
+                        color: var(--g-main);
+                        font-weight: bold;
+                    }
+
+        .contact-block {
+            background: linear-gradient(135deg, var(--g-dark), var(--g-main));
+            color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+            .contact-block h3 {
+                font-size: 20px;
+                margin-bottom: 20px;
+            }
+
+            .contact-block .contact-row {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                margin-bottom: 14px;
+                font-size: 15px;
+            }
+
+                .contact-block .contact-row .label {
+                    opacity: 0.8;
+                    min-width: 100px;
+                }
+
+                .contact-block .contact-row a {
+                    color: #fff;
+                    font-weight: 600;
+                }
+
+                    .contact-block .contact-row a:hover {
+                        text-decoration: underline;
+                    }
+
+        .contact-buttons {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+            .contact-buttons a {
+                flex: 1;
+                min-width: 150px;
+                text-align: center;
+                padding: 12px 20px;
+                border-radius: 8px;
+                font-weight: 700;
+                font-size: 14px;
+                color: #fff;
+                transition: .25s;
+                background: rgba(255,255,255,0.15);
+                border: 2px solid rgba(255,255,255,0.3);
+            }
+
+                .contact-buttons a:hover {
+                    background: #fff;
+                    color: var(--g-dark);
+                    transform: translateY(-2px);
+                }
+
+        @media(max-width: 760px) {
+            .contact-block .contact-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <div class="topbar">
+        <div class="wrap">
+            <div class="brand">
+                <div class="mark">БР</div>
+                <div class="txt"><b>БАРАНОВИЧСКИЙ РАЙПО</b><span>Районное потребительское общество</span></div>
+            </div>
+            <div class="burger" onclick="document.getElementById('m').classList.toggle('open')">☰</div>
+            <nav class="menu" id="m">
+                <a href="index.html">Главная</a>
+                <a href="list.html">Магазины и товары</a>
+                <a href="real-estate.html">Недвижимость</a>
+                <a href="#" class="active">Партнёрам</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <section class="sec">
+        <div class="wrap">
+            <h2 class="stitle">Стать партнёром</h2>
+            <p style="color: var(--muted); margin-bottom: 24px; font-size: 15px;">
+                Барановичское райпо открыто к сотрудничеству с поставщиками, производителями и предпринимателями. Мы предлагаем взаимовыгодные условия и долгосрочное партнёрство.
+            </p>
+
+            <!-- ВСТУПИТЕЛЬНЫЙ БЛОК -->
+            <div class="partner-intro">
+                <h3>Почему стоит работать с нами?</h3>
+                <p>
+                    Барановичское районное потребительское общество — это стабильная организация с многолетней историей,
+                    широкой сетью торговых объектов и собственным производством. Мы обеспечиваем товарами жителей города
+                    и района, поддерживаем местных производителей и развиваем сельские территории. Сотрудничество с нами —
+                    это надёжность, прозрачные условия и доступ к большой клиентской базе.
+                </p>
+            </div>
+
+            <!-- ИНФОРМАЦИОННЫЕ КАРТОЧКИ -->
+            <div class="info-card">
+                <h3><span class="icon">🤝</span> Направления сотрудничества</h3>
+                <ul>
+                    <li>Поставка продовольственных и непродовольственных товаров в наши магазины</li>
+                    <li>Совместное производство продукции (хлебобулочные, кондитерские, колбасные изделия)</li>
+                    <li>Аренда торговых помещений и складов на объектах райпо</li>
+                    <li>Закупка сельскохозяйственной продукции, дикоросов, вторичного сырья</li>
+                    <li>Оказание услуг (транспорт, логистика, ремонт, обслуживание)</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h3><span class="icon">📋</span> Требования к партнёрам</h3>
+                <ul>
+                    <li>Наличие зарегистрированного юридического лица или ИП</li>
+                    <li>Соответствие продукции требованиям качества и безопасности РБ</li>
+                    <li>Возможность обеспечения стабильных поставок</li>
+                    <li>Конкурентоспособные цены и гибкие условия оплаты</li>
+                    <li>Готовность предоставить необходимые документы и сертификаты</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h3><span class="icon">📝</span> Как начать сотрудничество</h3>
+                <p style="margin-bottom: 10px;">Процесс становления партнёром прост и прозрачен:</p>
+                <ul>
+                    <li><strong>Шаг 1.</strong> Отправьте нам коммерческое предложение или письмо о намерениях</li>
+                    <li><strong>Шаг 2.</strong> Наш специалист свяжется с вами для обсуждения условий</li>
+                    <li><strong>Шаг 3.</strong> Проведение переговоров и согласование договора</li>
+                    <li><strong>Шаг 4.</strong> Подписание договора и начало сотрудничества</li>
+                    <li><strong>Шаг 5.</strong> Регулярные поставки и совместное развитие</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h3><span class="icon">💼</span> Что мы предлагаем партнёрам</h3>
+                <ul>
+                    <li>Долгосрочные контракты и стабильный объём закупок</li>
+                    <li>Своевременную оплату по согласованным условиям</li>
+                    <li>Поддержку в продвижении продукции через нашу торговую сеть</li>
+                    <li>Участие в совместных маркетинговых акциях и мероприятиях</li>
+                    <li>Персонального менеджера для оперативного решения вопросов</li>
+                </ul>
+            </div>
+
+            <!-- БЛОК КОНТАКТОВ -->
+            <div class="contact-block">
+                <h3>Свяжитесь с нами</h3>
+                <p style="opacity: 0.9; margin-bottom: 20px;">
+                    Готовы обсудить сотрудничество? Напишите или позвоните — мы ответим в течение рабочего дня.
+                </p>
+
+                <div class="contact-row">
+                    <span class="label">Отдел:</span>
+                    <span>Отдел закупок и внешнеэкономической деятельности</span>
+                </div>
+                <div class="contact-row">
+                    <span class="label">Адрес:</span>
+                    <span>Республика Беларусь, г. Барановичи, ул. Гагарина, 19</span>
+                </div>
+                <div class="contact-row">
+                    <span class="label">Телефон:</span>
+                    <a href="tel:+375163123456">+375 (163) 12-34-56</a>
+                </div>
+                <div class="contact-row">
+                    <span class="label">E-mail:</span>
+                    <a href="mailto:partners@baranovichi-raipo.by">partners@baranovichi-raipo.by</a>
+                </div>
+                <div class="contact-row">
+                    <span class="label">Часы работы:</span>
+                    <span>Пн–Пт: 08:30 – 17:30 (обед 12:30 – 13:30)</span>
+                </div>
+
+                <div class="contact-buttons">
+                    <a href="mailto:partners@baranovichi-raipo.by">Написать на почту</a>
+                    <a href="tel:+375163123456">Позвонить</a>
+                    <a href="index.html#contacts">Все контакты</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="wrap">
+            <p>&copy; 2026 <b>Барановичское районное потребительское общество</b>. Все права защищены.</p>
+            <p>Мы открыты к диалогу и готовы рассмотреть любые предложения о сотрудничестве.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
