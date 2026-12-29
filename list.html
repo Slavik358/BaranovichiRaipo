@@ -6,7 +6,6 @@
     <title>Каталог скидок — Барановичское райпо</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        /* Сетка товаров */
         .products-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -117,26 +116,22 @@
     </style>
 </head>
 <body>
-
-    <!-- ШАПКА -->
     <div class="topbar">
         <div class="wrap">
             <div class="brand">
-                <div class="mark">БР</div>
+                <img class="mark" src="images/index/logo.png" alt="Логотип райпо" onerror="this.style.display='none'">
                 <div class="txt"><b>БАРАНОВИЧСКИЙ РАЙПО</b><span>Районное потребительское общество</span></div>
             </div>
             <div class="burger" onclick="document.getElementById('m').classList.toggle('open')">☰</div>
             <nav class="menu" id="m">
                 <a href="index.html">Главная</a>
-                <a href="index.html#about">О нас</a>
+                <a href="index.html#about">О Барановичском райпо</a>
                 <a href="#" class="active">Каталог скидок</a>
-                <a href="index.html#re">Вакансии</a>
+                <a href="index.html#re">Недвижимость и Вакансии</a>
                 <a href="index.html#contacts">Контакты</a>
             </nav>
         </div>
     </div>
-
-    <!-- КАТАЛОГ ТОВАРОВ -->
     <section class="sec">
         <div class="wrap">
             <h2 class="stitle">Каталог скидок</h2>
@@ -262,34 +257,9 @@
                         </div>
                     </div>
                 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
             </div>
         </div>
     </section>
-
-    <!-- ПОДВАЛ -->
     <footer>
         <div class="wrap">
             <p>&copy; 2026 <b>Барановичское районное потребительское общество</b>. Все права защищены.</p>

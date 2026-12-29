@@ -27,7 +27,6 @@ ul { list-style: none; }
 img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 18px; }
 
-/* ===== ШАПКА ===== */
 .topbar {
     background: var(--white);
     border-bottom: 1px solid var(--line);
@@ -54,8 +53,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .menu a:hover, .menu a.active { background: var(--g-main); color: #fff; transform: translateY(-1px); }
 .burger { display: none; font-size: 26px; color: var(--g-dark); cursor: pointer; }
 
-/* ===== HERO ===== */
-/* ===== ЛОГОТИП В HERO ===== */
 .hero-logo-wrap {
     align-self: flex-start;
     margin-bottom: 10px;
@@ -103,7 +100,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
     color: #fff; font-weight: 700; letter-spacing: 1px; opacity: .85; text-shadow: 0 2px 6px rgba(0,0,0,.3);
 }
 
-/* ===== ЗАГОЛОВКИ СЕКЦИЙ ===== */
 .sec { padding: 46px 0; }
 .sec.alt { background: var(--g-pale2); }
 .stitle {
@@ -115,7 +111,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
     background: var(--g-main); border-radius: 4px;
 }
 
-/* ===== О КОМПАНИИ + АККОРДЕОН ===== */
 .about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; }
 .about-text { color: var(--muted); font-size: 14.5px; }
 .about-text p { margin-bottom: 12px; }
@@ -133,7 +128,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .acc summary:hover { background: var(--g-pale); }
 .acc .body { padding: 0 18px 16px; font-size: 13.5px; color: var(--muted); }
 
-/* ===== ФОТОГАЛЕРЕЯ ===== */
 .gallery { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
 .gallery::-webkit-scrollbar { height: 6px; }
 .gallery::-webkit-scrollbar-thumb { background: var(--g-light); border-radius: 6px; }
@@ -146,7 +140,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
     color: #fff; font-size: 12px; font-weight: 600; opacity: .9;
 }
 
-/* ===== ОТРАСЛИ ===== */
 .acts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .act { border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); background: #fff; transition: .3s; cursor: pointer; }
 .act:hover { transform: translateY(-6px); }
@@ -160,7 +153,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .act .pic.import { background: linear-gradient(135deg, var(--g-darkest), var(--g-main)); display: flex; align-items: center; justify-content: center; gap: 14px; }
 .act .pic.import .io { background: #fff; color: var(--g-dark); font-weight: 900; font-size: 13px; padding: 8px 14px; border-radius: 6px; }
 
-/* ===== НЕДВИЖИМОСТЬ / ВАКАНСИИ ===== */
 .re-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .re-card { border-radius: 10px; overflow: hidden; background: #fff; box-shadow: var(--shadow); transition: .3s; display: flex; flex-direction: column; }
 .re-card:hover { transform: translateY(-6px); }
@@ -179,7 +171,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .btn.b3 { background: var(--g-dark); }
 .btn.b4 { background: var(--g-darkest); }
 
-/* ===== ЛОГОТИПЫ ===== */
 .logos { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; padding: 10px 0; }
 .logo-box {
     width: 90px; height: 70px; border: 1px solid var(--line); border-radius: 8px; display: flex;
@@ -188,7 +179,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 }
 .logo-box:hover { border-color: var(--g-main); box-shadow: var(--shadow); transform: translateY(-3px); }
 
-/* ===== КОНТАКТЫ ===== */
 .contacts { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: stretch; }
 .map {
     border-radius: 10px; overflow: hidden; min-height: 320px; background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
@@ -205,7 +195,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .c-info .row a:hover { transform: translateY(-2px); filter: brightness(1.1); }
 .c-info .all { text-align: center; color: var(--g-main); font-weight: 700; font-size: 13px; text-decoration: underline; }
 
-/* ===== МАГАЗИНЫ (СПИСОК) ===== */
 .shops-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
 .shop-card { background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); transition: .3s; }
 .shop-card[open] { border-color: var(--g-main); box-shadow: 0 8px 24px rgba(27,94,32,.18); }
@@ -238,7 +227,7 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 }
 .product-category h4::before { content: ""; width: 8px; height: 8px; background: var(--g-mid); border-radius: 50%; }
 .product-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
-/* ===== КАРТОЧКА ТОВАРА С КАРТИНКОЙ ===== */
+
 .product-item {
     background: var(--white);
     padding: 12px;
@@ -255,8 +244,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
         transform: translateX(4px);
         box-shadow: 0 4px 12px rgba(27,94,32,.1);
     }
-
-/* Картинка товара */
 .product-img {
     width: 100px;
     height: 100px;
@@ -273,8 +260,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
         object-fit: cover;
         display: block;
     }
-
-    /* Заглушка, если картинка не загрузилась */
     .product-img .fallback {
         width: 100%;
         height: 100%;
@@ -285,8 +270,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
         align-items: center;
         justify-content: center;
     }
-
-/* Информация о товаре */
 .product-info {
     flex: 1;
     display: flex;
@@ -323,7 +306,6 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
         align-self: flex-start;
         margin-top: 4px;
     }
-/* Блок с двумя ценами */
 .price-block {
     display: flex;
     align-items: center;
@@ -347,7 +329,7 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
     border-radius: 8px;
     white-space: nowrap;
 }
-/* Мобильная версия */
+
 @media(max-width: 760px) {
     .product-item {
         gap: 10px;
@@ -368,12 +350,10 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
     }
 }
 
-/* ===== ПОДВАЛ ===== */
 footer { background: var(--g-darkest); color: #cfe8d2; padding: 30px 0; text-align: center; font-size: 13px; }
 footer b { color: #fff; }
 footer p + p { margin-top: 8px; opacity: .7; }
 
-/* ===== АДАПТИВ ===== */
 @media(max-width: 980px) {
     .acts, .re-grid { grid-template-columns: repeat(2, 1fr); }
     .about-grid, .contacts { grid-template-columns: 1fr; }
@@ -392,7 +372,6 @@ footer p + p { margin-top: 8px; opacity: .7; }
     .shop-badge { margin-left: 0; }
     .product-list { grid-template-columns: 1fr; }
 }
-/* ===== НЕДВИЖИМОСТЬ ===== */
 .filter-bar {
     display: flex;
     flex-wrap: wrap;
@@ -436,7 +415,6 @@ footer p + p { margin-top: 8px; opacity: .7; }
     display: none;
 }
 
-/* Статусы сделок */
 .sb-sale {
     background: var(--g-main);
 }
@@ -449,7 +427,7 @@ footer p + p { margin-top: 8px; opacity: .7; }
     background: #E67E22;
 }
 
-/* Таблица характеристик в раскрытой панели */
+
 .spec-table {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -528,7 +506,6 @@ footer p + p { margin-top: 8px; opacity: .7; }
     }
 }
 
-/* Картинки вместо эмодзи в иконке объекта */
 .shop-icon {
     width: 64px;
     height: 64px;
@@ -550,8 +527,6 @@ footer p + p { margin-top: 8px; opacity: .7; }
         object-fit: cover;
         display: block;
     }
-
-    /* Заглушка, если картинка не загрузилась */
     .shop-icon .fallback {
         width: 100%;
         height: 100%;

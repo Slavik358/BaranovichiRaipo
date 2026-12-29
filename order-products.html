@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Покупка продукции — Барановичское райпо</title>
+    <title>Покупка и закупка продукции — Барановичское райпо</title>
     <link rel="stylesheet" href="style.css">
     <style>
         .partner-intro {
@@ -88,6 +88,49 @@
                         font-weight: bold;
                     }
 
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        .step {
+            background: var(--g-pale2);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 16px;
+            text-align: center;
+            position: relative;
+        }
+
+            .step .num {
+                width: 36px;
+                height: 36px;
+                background: var(--g-main);
+                color: #fff;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 900;
+                font-size: 16px;
+                margin: 0 auto 10px;
+            }
+
+            .step .title {
+                color: var(--g-dark);
+                font-weight: 700;
+                font-size: 14px;
+                margin-bottom: 4px;
+            }
+
+            .step .desc {
+                color: var(--muted);
+                font-size: 13px;
+                line-height: 1.4;
+            }
+
         .contact-block {
             background: linear-gradient(135deg, var(--g-dark), var(--g-main));
             color: #fff;
@@ -150,6 +193,20 @@
                     transform: translateY(-2px);
                 }
 
+        .notice {
+            background: #FFF8E1;
+            border-left: 4px solid #F9A825;
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-top: 16px;
+            color: #5D4037;
+            font-size: 14px;
+        }
+
+            .notice b {
+                color: #E65100;
+            }
+
         @media(max-width: 760px) {
             .contact-block .contact-row {
                 flex-direction: column;
@@ -160,102 +217,134 @@
             .contact-buttons {
                 flex-direction: column;
             }
+
+            .steps {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
 <body>
-
-    <!-- ШАПКА -->
     <div class="topbar">
         <div class="wrap">
             <div class="brand">
-                <div class="mark">БР</div>
+                <img class="mark" src="images/index/logo.png" alt="Логотип райпо" onerror="this.style.display='none'">
                 <div class="txt"><b>БАРАНОВИЧСКИЙ РАЙПО</b><span>Районное потребительское общество</span></div>
             </div>
             <div class="burger" onclick="document.getElementById('m').classList.toggle('open')">☰</div>
             <nav class="menu" id="m">
                 <a href="index.html">Главная</a>
-                <a href="list.html">Магазины и товары</a>
-                <a href="real-estate.html">Недвижимость</a>
+                <a href="list.html">Каталог скидок</a>
+                <a href="real-estate.html">Недвижимость и Вакансии</a>
                 <a href="#" class="active">Покупка продукции</a>
                 <a href="index.html#contacts">Контакты</a>
             </nav>
         </div>
     </div>
-
-    <!-- ОСНОВНОЙ КОНТЕНТ -->
     <section class="sec">
         <div class="wrap">
-            <h2 class="stitle">Покупка продукции</h2>
+            <h2 class="stitle">Покупка и закупка продукции</h2>
             <p style="color: var(--muted); margin-bottom: 24px; font-size: 15px;">
-                Барановичское райпо реализует продукцию собственного производства оптовым и розничным покупателям. Мы предлагаем качественные товары по доступным ценам с доставкой по региону.
+                Барановичское райпо работает в двух направлениях: закупаем сельскохозяйственную продукцию у населения и реализуем товары собственного производства по договорам.
             </p>
-
-            <!-- ВСТУПИТЕЛЬНЫЙ БЛОК -->
             <div class="partner-intro">
-                <h3>Почему стоит покупать у нас?</h3>
+                <h3>Как мы работаем</h3>
                 <p>
-                    Барановичское районное потребительское общество производит колбасные изделия на собственных предприятиях с соблюдением всех стандартов качества. Мы работаем как с оптовыми покупателями (магазины, кафе, организации), так и с розничными клиентами. Покупая напрямую у производителя, вы получаете свежую продукцию по выгодным ценам без посредников.
+                    Райпо закупает овощи, фрукты и дикоросы у населения по ценам, которые регулирует руководство в зависимости от спроса и предложения. Продукция собственного производства (колбасные, хлебобулочные и кондитерские изделия) реализуется оптовым и розничным покупателям по договорам. Мясная продукция продаётся через биржу.
                 </p>
             </div>
-
-            <!-- ИНФОРМАЦИОННЫЕ КАРТОЧКИ -->
             <div class="info-card">
-                <h3>Что вы можете купить</h3>
+                <h3><span class="icon">🥕</span> Закупка овощей у населения</h3>
+                <p style="margin-bottom: 10px;">Если вы хотите сдать выращенные овощи, фрукты или дикоросы — порядок работы следующий:</p>
+                <div class="steps">
+                    <div class="step">
+                        <div class="num">1</div>
+                        <div class="title">Согласование дня</div>
+                        <div class="desc">Свяжитесь с нами и согласуйте день, когда вы привезёте продукцию</div>
+                    </div>
+                    <div class="step">
+                        <div class="num">2</div>
+                        <div class="title">Паспорт</div>
+                        <div class="desc">При себе необходимо иметь паспорт для оформления документов</div>
+                    </div>
+                    <div class="step">
+                        <div class="num">3</div>
+                        <div class="title">Квитанция</div>
+                        <div class="desc">Кладовщик принимает продукцию и оформляет закупочную квитанцию</div>
+                    </div>
+                    <div class="step">
+                        <div class="num">4</div>
+                        <div class="title">Оплата</div>
+                        <div class="desc">В кассе вы сразу получаете деньги за сданную продукцию</div>
+                    </div>
+                </div>
+                <div class="notice">
+                    <b>Важно:</b> цены на закупаемую продукцию регулируются руководством райпо и зависят от текущего спроса и предложения на рынке. Актуальные цены уточняйте по телефону.
+                </div>
+            </div>
+            <div class="info-card">
+                <h3><span class="icon">📄</span> Продажа продукции по договорам</h3>
+                <p style="margin-bottom: 10px;">Продукция собственного производства (колбасные, хлебобулочные, кондитерские изделия) реализуется по следующей схеме:</p>
+                <div class="steps">
+                    <div class="step">
+                        <div class="num">1</div>
+                        <div class="title">Договор</div>
+                        <div class="desc">Заключается договор на поставку продукции</div>
+                    </div>
+                    <div class="step">
+                        <div class="num">2</div>
+                        <div class="title">Счёт</div>
+                        <div class="desc">Выставляется счёт на оплату согласованного объёма</div>
+                    </div>
+                    <div class="step">
+                        <div class="num">3</div>
+                        <div class="title">Оплата</div>
+                        <div class="desc">Покупатель оплачивает счёт по безналичному расчёту</div>
+                    </div>
+                    <div class="step">
+                        <div class="num">4</div>
+                        <div class="title">Самовывоз</div>
+                        <div class="desc">После оплаты продукция забирается покупателем</div>
+                    </div>
+                </div>
+            </div>
+            <div class="info-card">
+                <h3><span class="icon">🥩</span> Продажа мясной продукции</h3>
+                <p>
+                    Мясная продукция реализуется <b>через биржу</b> в соответствии с действующим законодательством Республики Беларусь. Процедура аналогична общей схеме: после заключения договора и оплаты через биржевые торги покупатель забирает продукцию. Подробности уточняйте у ведущего специалиста по заготовкам.
+                </p>
+            </div>
+            <div class="info-card">
+                <h3><span class="icon">🛒</span> Что мы закупаем у населения</h3>
                 <ul>
-                    <li>Колбасные изделия (варёные, полукопчёные, сырокопчёные)</li>
-                    <li>Хлебобулочные изделия (хлеб, батоны, булочки)</li>
-                    <li>Кондитерские изделия (торты, пирожные, печенье)</li>
-                    <li>Мясные полуфабрикаты</li>
-                    <li>Продукция общественного питания (готовые обеды, выпечка)</li>
+                    <li>Овощи и корнеплоды (картофель, морковь, свёкла, капуста и др.)</li>
+                    <li>Фрукты и ягоды (яблоки, груши, смородина, малина и др.)</li>
+                    <li>Дикорастущие грибы и ягоды</li>
+                    <li>Лекарственные травы и техническое сырьё</li>
+                    <li>Вторичное сырьё</li>
                 </ul>
             </div>
-
-            <div class="info-card">
-                <h3>Как оформить заказ</h3>
-                <p style="margin-bottom: 10px;">Процесс покупки прост и занимает минимум времени:</p>
-                <ul>
-                    <li><strong>Шаг 1.</strong> Ознакомьтесь с ассортиментом и ценами на сайте или в магазине</li>
-                    <li><strong>Шаг 2.</strong> Свяжитесь с отделом продаж по телефону или e-mail</li>
-                    <li><strong>Шаг 3.</strong> Согласуйте состав заказа, объём и дату доставки</li>
-                    <li><strong>Шаг 4.</strong> Получите счёт на оплату (для юрлиц) или оплатите на месте</li>
-                    <li><strong>Шаг 5.</strong> Получите свежую продукцию в согласованные сроки</li>
-                </ul>
-            </div>
-
-            <div class="info-card">
-                <h3>Для оптовых покупателей</h3>
-                <ul>
-                    <li>Заключение договора на регулярные поставки</li>
-                    <li>Персональный менеджер для вашего заказа</li>
-                    <li>Специальные цены при объёме от 100 кг</li>
-                    <li>Возможность заказа продукции под вашим брендом</li>
-                    <li>Отсрочка платежа для проверенных партнёров</li>
-                </ul>
-            </div>
-
-            <!-- БЛОК КОНТАКТОВ -->
             <div class="contact-block">
-                <h3>Свяжитесь с отделом продаж</h3>
+                <h3>Контакты отдела заготовок и продаж</h3>
                 <p style="opacity: 0.9; margin-bottom: 20px;">
-                    Хотите сделать заказ или узнать актуальные цены? Напишите или позвоните — мы ответим в течение рабочего дня.
+                    По всем вопросам закупки продукции у населения и продажи продукции райпо обращайтесь по телефонам ниже.
                 </p>
 
                 <div class="contact-row">
-                    <span class="label">Отдел:</span>
-                    <span>Торговый отдел</span>
+                    <span class="label">Руководитель:</span>
+                    <a href="tel:+375163464025">46-40-25</a>
+                </div>
+                <div class="contact-row">
+                    <span class="label">Вед. спец. по заготовкам:</span>
+                    <a href="tel:+375163464023">46-40-23</a>
                 </div>
                 <div class="contact-row">
                     <span class="label">Адрес:</span>
                     <span>Республика Беларусь, г. Барановичи, ул. Гагарина, 19</span>
                 </div>
                 <div class="contact-row">
-                    <span class="label">Телефон:</span>
-                    <a href="tel:08163647274">08163 64 72 74</a>
-                </div>
-                <div class="contact-row">
                     <span class="label">E-mail:</span>
-                    <a href="mailto:brnraipo@opsbrest.by">brnraipo@opsbrest.b</a>
+                    <a href="mailto:brnraipo@opsbrest.by">brnraipo@opsbrest.by</a>
                 </div>
                 <div class="contact-row">
                     <span class="label">Часы работы:</span>
@@ -263,20 +352,18 @@
                 </div>
 
                 <div class="contact-buttons">
+                    <a href="tel:+375163464025">Позвонить руководителю</a>
+                    <a href="tel:+375163464023">Позвонить специалисту</a>
                     <a href="mailto:brnraipo@opsbrest.by">Написать на почту</a>
-                    <a href="tel:08163647274">Позвонить</a>
-                    <a href="index.html#contacts">Все контакты</a>
                 </div>
             </div>
 
         </div>
     </section>
-
-    <!-- ПОДВАЛ -->
     <footer>
         <div class="wrap">
             <p>&copy; 2026 <b>Барановичское районное потребительское общество</b>. Все права защищены.</p>
-            <p>Мы готовы принять ваш заказ и доставить свежую продукцию в удобное для вас время.</p>
+            
         </div>
     </footer>
 
