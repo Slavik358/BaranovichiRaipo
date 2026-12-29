@@ -7,26 +7,22 @@
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-
-    <!-- ШАПКА -->
     <div class="topbar">
         <div class="wrap">
             <div class="brand">
-                <div class="mark">БР</div>
+                <img class="mark" src="images/index/logo.png" alt="Логотип райпо" onerror="this.style.display='none'">
                 <div class="txt"><b>БАРАНОВИЧСКИЙ РАЙПО</b><span>Районное потребительское общество</span></div>
             </div>
             <div class="burger" onclick="document.getElementById('m').classList.toggle('open')">☰</div>
             <nav class="menu" id="m">
                 <a href="../index.html">Главная</a>
-                <a href="../list.html">Магазины и товары</a>
+                <a href="../list.html">Каталог скидок</a>
                 <a href="#" class="active">Недвижимость</a>
                 <a href="../index.html#re">Вакансии</a>
                 <a href="../index.html#contacts">Контакты</a>
             </nav>
         </div>
     </div>
-
-    <!-- СПИСОК ОБЪЕКТОВ -->
     <section class="sec">
         <div class="wrap">
             <h2 class="stitle">Объекты недвижимости</h2>
@@ -34,7 +30,6 @@
                 Нажмите на карточку объекта, чтобы раскрыть панель с характеристиками, ценой и контактами ответственного.
             </p>
             <div class="shops-grid">
-                <!-- ОБЪЕКТ 1 -->
                 <details class="shop-card re-object" data-district="baranovichi">
                     <summary>
                         <div class="shop-header">
@@ -61,8 +56,6 @@
                         </div>
                     </div>
                 </details>
-
-                <!-- ОБЪЕКТ 1 -->
                 <details class="shop-card re-object" data-district="baranovichi">
                     <summary>
                         <div class="shop-header">
@@ -89,8 +82,6 @@
                         </div>
                     </div>
                 </details>
-
-                <!-- ОБЪЕКТ 1 -->
                 <details class="shop-card re-object" data-district="baranovichi">
                     <summary>
                         <div class="shop-header">
@@ -117,8 +108,6 @@
                         </div>
                     </div>
                 </details>
-
-                <!-- ОБЪЕКТ 1 -->
                 <details class="shop-card re-object" data-district="baranovichi">
                     <summary>
                         <div class="shop-header">
@@ -145,23 +134,15 @@
                         </div>
                     </div>
                 </details>
-
-
-
-
             </div>
         </div>
     </section>
-
-    <!-- ПОДВАЛ -->
     <footer>
         <div class="wrap">
             <p>&copy; 2026 <b>Барановичское районное потребительское общество</b>. Все права защищены.</p>
-            <p>Цены и характеристики носят справочный характер. Актуальную информацию уточняйте по телефону.</p>
+            <p>Цены и характеристики носят справочный характер.</p>
         </div>
     </footer>
-
-    <!-- СКРИПТ ФИЛЬТРАЦИИ -->
     <script>
         const chips = document.querySelectorAll('.chip');
         const cards = document.querySelectorAll('.re-object');
